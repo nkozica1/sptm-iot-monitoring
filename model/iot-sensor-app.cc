@@ -1,5 +1,5 @@
-
 #include "iot-sensor-app.h"
+#include "iot-sensor-header.h"
 
 #include "ns3/log.h"
 #include "ns3/packet.h"
@@ -13,7 +13,7 @@ namespace ns3
 NS_LOG_COMPONENT_DEFINE("IoTSensorApp");
 NS_OBJECT_ENSURE_REGISTERED(IoTSensorApp);
 
-// Registracija nase aplikacije u ns-3
+// Registracija aplikacije u ns-3
 TypeId
 IoTSensorApp::GetTypeId()
 {
@@ -83,9 +83,9 @@ IoTSensorApp::StartApplication()
         }
     }
 
-    // Zakazujemo slanje prvog paketa
     m_sendEvent = Simulator::ScheduleNow(
-        &IoTSensorApp::SendPacket, this
+        &IoTSensorApp::SendPacket,
+        this
     );
 }
 
@@ -107,7 +107,7 @@ IoTSensorApp::StopApplication()
     }
 }
 
-// Slanje jednog UDP paketa
+// Slanje UDP paketa sa IoT zaglavljem
 void
 IoTSensorApp::SendPacket()
 {
@@ -116,8 +116,40 @@ IoTSensorApp::SendPacket()
         return;
     }
 
-    Ptr<Packet> packet = Create<Packet>(m_packetSize);
+    // Kreiranje naseg IoT zaglavlja
+    IoTSensorHeader header;
 
+    header.SetSensorId(m_sensorId);
+    header.SetSequence(m_sequence);
+    header.SetMessageType(IoTSensorHeader::MEASUREMENT);
+
+    uint64_t timestampNs =
+        static_cast<uint64_t>(
+            Simulator::Now().GetNanoSeconds()
+        );
+
+    header.SetTimestamp(timestampNs);
+
+    // Velicina zaglavlja iznosi 17 bajtova
+    uint32_t headerSize = header.GetSerializedSize();
+
+    if (m_packetSize < headerSize)
+    {
+        NS_FATAL_ERROR(
+            "IoT sensor: PacketSize must be at least "
+            << headerSize << " bytes"
+        );
+    }
+
+    // Ukupna velicina paketa ostaje 64 bajta
+    uint32_t payloadSize = m_packetSize - headerSize;
+
+    Ptr<Packet> packet = Create<Packet>(payloadSize);
+
+    // Dodavanje IoT zaglavlja na pocetak paketa
+    packet->AddHeader(header);
+
+    // Slanje paketa
     int sent = m_socket->Send(packet);
 
     if (sent >= 0)
@@ -126,7 +158,9 @@ IoTSensorApp::SendPacket()
             "Time: " << Simulator::Now().GetSeconds()
             << " s | Sensor: " << m_sensorId
             << " | Sequence: " << m_sequence
-            << " | Sent: " << sent << " bytes"
+            << " | Type: MEASUREMENT"
+            << " | Timestamp: " << timestampNs
+            << " ns | Sent: " << sent << " bytes"
         );
     }
     else
