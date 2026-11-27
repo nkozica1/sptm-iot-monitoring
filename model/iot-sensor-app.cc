@@ -1,3 +1,4 @@
+
 #include "iot-sensor-app.h"
 #include "iot-sensor-header.h"
 
@@ -7,13 +8,14 @@
 #include "ns3/udp-socket-factory.h"
 #include "ns3/inet-socket-address.h"
 
+#include <vector>
+
 namespace ns3
 {
 
 NS_LOG_COMPONENT_DEFINE("IoTSensorApp");
 NS_OBJECT_ENSURE_REGISTERED(IoTSensorApp);
 
-// Registracija aplikacije u ns-3
 TypeId
 IoTSensorApp::GetTypeId()
 {
@@ -25,7 +27,6 @@ IoTSensorApp::GetTypeId()
     return tid;
 }
 
-// Konstruktor
 IoTSensorApp::IoTSensorApp()
     : m_socket(nullptr),
       m_serverPort(0),
@@ -41,7 +42,6 @@ IoTSensorApp::~IoTSensorApp()
 {
 }
 
-// Podesavanje parametara senzora
 void
 IoTSensorApp::Setup(Ipv4Address serverAddress,
                     uint16_t serverPort,
@@ -56,7 +56,6 @@ IoTSensorApp::Setup(Ipv4Address serverAddress,
     m_sensorId = sensorId;
 }
 
-// Pokretanje aplikacije
 void
 IoTSensorApp::StartApplication()
 {
@@ -89,7 +88,6 @@ IoTSensorApp::StartApplication()
     );
 }
 
-// Zaustavljanje aplikacije
 void
 IoTSensorApp::StopApplication()
 {
@@ -107,7 +105,6 @@ IoTSensorApp::StopApplication()
     }
 }
 
-// Slanje UDP paketa sa IoT zaglavljem
 void
 IoTSensorApp::SendPacket()
 {
@@ -116,12 +113,30 @@ IoTSensorApp::SendPacket()
         return;
     }
 
-    // Kreiranje naseg IoT zaglavlja
+    // Simulirane vrijednosti pritiska vode.
+    // Pet vrijednosti ponavlja se ciklicno:
+    // 3.0, 3.4, 3.8, 4.2 i 4.6 bar.
+
+    const uint32_t pressureMilliBar =
+        3000 + (m_sequence % 5) * 400;
+
+    // Kriticni prag: 4.0 bar
+    const uint32_t thresholdMilliBar = 4000;
+
+    bool isAlarm =
+        pressureMilliBar >= thresholdMilliBar;
+
+    // Kreiranje IoT zaglavlja
     IoTSensorHeader header;
 
     header.SetSensorId(m_sensorId);
     header.SetSequence(m_sequence);
-    header.SetMessageType(IoTSensorHeader::MEASUREMENT);
+
+    header.SetMessageType(
+        isAlarm
+            ? IoTSensorHeader::ALARM
+            : IoTSensorHeader::MEASUREMENT
+    );
 
     uint64_t timestampNs =
         static_cast<uint64_t>(
@@ -130,26 +145,34 @@ IoTSensorApp::SendPacket()
 
     header.SetTimestamp(timestampNs);
 
-    // Velicina zaglavlja iznosi 17 bajtova
     uint32_t headerSize = header.GetSerializedSize();
 
-    if (m_packetSize < headerSize)
+    // Potrebna su jos 4 bajta za vrijednost pritiska
+    if (m_packetSize < headerSize + 4)
     {
         NS_FATAL_ERROR(
             "IoT sensor: PacketSize must be at least "
-            << headerSize << " bytes"
+            << headerSize + 4 << " bytes"
         );
     }
 
-    // Ukupna velicina paketa ostaje 64 bajta
     uint32_t payloadSize = m_packetSize - headerSize;
 
-    Ptr<Packet> packet = Create<Packet>(payloadSize);
+    // Simulirani podatak pritiska zapisujemo u
+    // prva cetiri bajta payload-a (network byte order).
+    std::vector<uint8_t> payload(payloadSize, 0);
 
-    // Dodavanje IoT zaglavlja na pocetak paketa
+    payload[0] = (pressureMilliBar >> 24) & 0xFF;
+    payload[1] = (pressureMilliBar >> 16) & 0xFF;
+    payload[2] = (pressureMilliBar >> 8) & 0xFF;
+    payload[3] = pressureMilliBar & 0xFF;
+
+    Ptr<Packet> packet =
+        Create<Packet>(payload.data(), payloadSize);
+
+    // Dodajemo nase IoT zaglavlje
     packet->AddHeader(header);
 
-    // Slanje paketa
     int sent = m_socket->Send(packet);
 
     if (sent >= 0)
@@ -158,9 +181,11 @@ IoTSensorApp::SendPacket()
             "Time: " << Simulator::Now().GetSeconds()
             << " s | Sensor: " << m_sensorId
             << " | Sequence: " << m_sequence
-            << " | Type: MEASUREMENT"
-            << " | Timestamp: " << timestampNs
-            << " ns | Sent: " << sent << " bytes"
+            << " | Pressure: "
+            << pressureMilliBar / 1000.0
+            << " bar | Type: "
+            << (isAlarm ? "ALARM" : "MEASUREMENT")
+            << " | Sent: " << sent << " bytes"
         );
     }
     else
@@ -177,7 +202,6 @@ IoTSensorApp::SendPacket()
     ScheduleNextPacket();
 }
 
-// Zakazivanje sljedeceg paketa
 void
 IoTSensorApp::ScheduleNextPacket()
 {

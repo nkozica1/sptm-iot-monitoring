@@ -9,6 +9,7 @@
 #include "ns3/inet-socket-address.h"
 
 #include <iostream>
+#include <cstdint>
 
 namespace ns3
 {
@@ -106,24 +107,39 @@ IoTServerApp::HandleRead(Ptr<Socket> socket)
 
         IoTSensorHeader header;
 
-        if (packetSize < header.GetSerializedSize())
+        // Paket mora sadrzavati zaglavlje i
+        // najmanje 4 bajta za pritisak
+        if (packetSize < header.GetSerializedSize() + 4)
         {
             NS_LOG_WARN("Received packet is too small");
             continue;
         }
 
-        // Uklanjanje i citanje naseg IoT zaglavlja
+        // Citanje IoT zaglavlja
         packet->RemoveHeader(header);
 
         uint32_t sensorId = header.GetSensorId();
         uint32_t sequence = header.GetSequence();
         uint8_t messageType = header.GetMessageType();
 
+        // Citanje pritiska iz prva 4 bajta payload-a
+        uint8_t pressureBytes[4];
+
+        packet->CopyData(pressureBytes, 4);
+
+        uint32_t pressureMilliBar =
+            (static_cast<uint32_t>(pressureBytes[0]) << 24) |
+            (static_cast<uint32_t>(pressureBytes[1]) << 16) |
+            (static_cast<uint32_t>(pressureBytes[2]) << 8) |
+            static_cast<uint32_t>(pressureBytes[3]);
+
+        double pressureBar = pressureMilliBar / 1000.0;
+
         // Racunanje kasnjenja
         Time sendTime = NanoSeconds(header.GetTimestamp());
         Time delay = Simulator::Now() - sendTime;
 
-        // Evidencija primljenih paketa
+        // Evidencija paketa
         m_receivedPackets++;
         m_receivedBytes += packetSize;
 
@@ -132,6 +148,7 @@ IoTServerApp::HandleRead(Ptr<Socket> socket)
             m_receivedAlarms++;
         }
 
+        // Ispis rezultata
         std::cout
             << "Time: "
             << Simulator::Now().GetSeconds()
@@ -139,7 +156,9 @@ IoTServerApp::HandleRead(Ptr<Socket> socket)
             << sensorId
             << " | Sequence: "
             << sequence
-            << " | Type: "
+            << " | Pressure: "
+            << pressureBar
+            << " bar | Type: "
             << (messageType == IoTSensorHeader::ALARM
                     ? "ALARM" : "MEASUREMENT")
             << " | Size: "
