@@ -1,0 +1,10 @@
+--- a/src/wifi/model/wifi-radio-energy-model.cc
++++ b/src/wifi/model/wifi-radio-energy-model.cc
+@@ -305,6 +305,7 @@
+     {
+         m_switchToOffEvent.Cancel();
+         Time durationToOff = GetMaximumTimeInState(newPhyState);
++        m_switchToOffEvent.Cancel();
+         m_switchToOffEvent = Simulator::Schedule(durationToOff,
+                                                  &WifiRadioEnergyModel::ChangeState,
+                                                  this,
