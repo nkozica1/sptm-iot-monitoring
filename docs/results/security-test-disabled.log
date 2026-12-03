@@ -1,0 +1,76 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+
+===== IOT WIFI SIMULATION =====
+Wi-Fi standard: IEEE 802.11g
+Number of sensors: 1
+Packet size: 64 bytes
+Interval: 60 s
+Sleep mode: DISABLED
+Simulation duration: 305 s
+Initial energy: 1200 J
+Pressure threshold: 4.0 bar
+Server IP: 10.1.2.2
+===============================
+
+IoT server started on port 9000
+Time: 2.01149 s | Sensor: 1 | Sequence: 0 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 11.4853 ms
+SECURITY TEST TX | VALID | Time: 10 s | Sent: 96 B
+Time: 10.0024 s | Sensor: 1000 | Sequence: 1 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 96 B | Delay: 2.37482 ms
+SECURITY TEST TX | REPLAY | Time: 11 s | Sent: 96 B
+Time: 11.0024 s | Sensor: 1000 | Sequence: 1 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 96 B | Delay: 1002.37 ms
+SECURITY TEST TX | MODIFIED | Time: 12 s | Sent: 96 B
+Time: 12.0024 s | Sensor: 1000 | Sequence: 2 | Pressure: 6 bar | Type: ALARM | Size: 96 B | Delay: 2002.37 ms
+SECURITY TEST TX | WRONG KEY | Time: 13 s | Sent: 96 B
+Time: 13.0024 s | Sensor: 1000 | Sequence: 3 | Pressure: 6 bar | Type: ALARM | Size: 96 B | Delay: 3002.37 ms
+SECURITY TEST TX | UNSIGNED | Time: 14 s | Sent: 64 B
+Time: 14.0023 s | Sensor: 1000 | Sequence: 4 | Pressure: 6 bar | Type: ALARM | Size: 64 B | Delay: 4002.31 ms
+REQUEST CREATED | Sensor: 1 | Time: 20 s
+REQUEST TX | Sensor: 1 | Request ID: 1 | Attempt: 1 | Time: 20 s | Socket accepted: 1
+REQUEST RX | Sensor: 1 | Request ID: 1 | Time: 20.0083 s
+RESPONSE GENERATED | Sensor: 1 | Pressure: 3.2 bar | Time: 20.0083 s
+REQUEST COMPLETED | Sensor: 1 | Request ID: 1 | Attempts: 1 | Response time: 0.0106535 s
+Time: 20.0107 s | Sensor: 1 | Sequence: 1 | Pressure: 3.2 bar | Type: RESPONSE | Size: 64 B | Delay: 2.36522 ms
+ALARM DETECTED | Sensor: 1 | Time: 32 s | Pressure: 4.6 bar
+ALARM TX | Sensor: 1 | Sequence: 1 | Detected: 32 s | Time: 32 s
+Time: 32.0023 s | Sensor: 1 | Sequence: 1 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30522 ms
+Time: 62.0023 s | Sensor: 1 | Sequence: 2 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30522 ms
+Time: 122.002 s | Sensor: 1 | Sequence: 3 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30522 ms
+ALARM DETECTED | Sensor: 1 | Time: 152 s | Pressure: 4.6 bar
+ALARM TX | Sensor: 1 | Sequence: 4 | Detected: 152 s | Time: 152 s
+Time: 152.01 s | Sensor: 1 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 9.55727 ms
+Time: 182.002 s | Sensor: 1 | Sequence: 5 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30522 ms
+Time: 242.002 s | Sensor: 1 | Sequence: 6 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30522 ms
+ALARM DETECTED | Sensor: 1 | Time: 272 s | Pressure: 4.6 bar
+ALARM TX | Sensor: 1 | Sequence: 7 | Detected: 272 s | Time: 272 s
+Time: 272.002 s | Sensor: 1 | Sequence: 7 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30522 ms
+Time: 302.008 s | Sensor: 1 | Sequence: 8 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 7.52127 ms
+
+===== IOT SERVER RESULTS =====
+Received packets: 15
+Received bytes: 1088
+Received alarms: 6
+==============================
+
+===== SECURITY RESULTS =====
+Security enabled: 0
+Server authentication rejects: 0
+Sensor authentication rejects: 0
+Server replay rejects: 0
+============================
+
+===== QUERY RESULTS =====
+Received responses: 1
+Pending requests: 0
+Detected alarms: 3
+
+Planned regular reports: 6
+Received packets (regular + alarms + responses): 15
+Actual received alarms: 6
+
+===== ENERGY RESULTS =====
+Sensor 1
+Initial energy: 1200 J
+Remaining energy: 949.997 J
+Consumed energy: 250.003 J
+

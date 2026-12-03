@@ -14,7 +14,9 @@ public:
     enum MessageType : uint8_t
     {
         MEASUREMENT = 0,
-        ALARM = 1
+        ALARM = 1,
+        REQUEST = 2,
+        RESPONSE = 3
     };
 
     IoTSensorHeader();
