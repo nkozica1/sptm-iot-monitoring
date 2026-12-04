@@ -1,0 +1,14 @@
+--- a/src/wifi/model/wifi-phy-state-helper.cc
++++ b/src/wifi/model/wifi-phy-state-helper.cc
+@@ -619,6 +619,11 @@
+     case WifiPhyState::CCA_BUSY:
+         LogPreviousIdleAndCcaBusyStates();
+         break;
++    case WifiPhyState::SLEEP:
++        m_stateLogger(m_startSleep, now - m_startSleep, WifiPhyState::SLEEP);
++        m_sleeping = false;
++        m_endSleep = now;
++        break;
+     default:
+         NS_FATAL_ERROR("Invalid WifiPhy state.");
+         break;

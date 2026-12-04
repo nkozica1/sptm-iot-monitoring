@@ -1,0 +1,52 @@
+[0/2] Re-checking globbed directories...
+[1/2] Building CXX object src/wifi/CMakeFiles/libwifi-obj.dir/model/wifi-phy-state-helper.cc.o
+[2/2] Linking CXX shared library /home/etftk/ns-allinone-3.42/ns-3.42/build/lib/libns3.42-wifi-default.so
+
+===== IOT WIFI SIMULATION =====
+Wi-Fi standard: IEEE 802.11g
+Number of sensors: 1
+Packet size: 64 bytes
+Interval: 60 s
+Sleep mode: ENABLED
+Simulation duration: 1000 s
+Initial energy: 50 J
+Pressure threshold: 4.0 bar
+Server IP: 10.1.2.2
+===============================
+
+IoT server started on port 9000
+Time: 2.01149 s | Sensor: 1 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 11.4853 ms
+SLEEP REQUEST | Sensor: 1 | Time: 3 s
+WAKE UP | Sensor: 1 | Time: 60 s
+Time: 62.0095 s | Sensor: 1 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 9.51227 ms
+SLEEP REQUEST | Sensor: 1 | Time: 63 s
+WAKE UP | Sensor: 1 | Time: 120 s
+Time: 122.008 s | Sensor: 1 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 7.56627 ms
+SLEEP REQUEST | Sensor: 1 | Time: 123 s
+WAKE UP | Sensor: 1 | Time: 180 s
+Time: 182.007 s | Sensor: 1 | Sequence: 3 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 6.55727 ms
+SLEEP REQUEST | Sensor: 1 | Time: 183 s
+WAKE UP | Sensor: 1 | Time: 240 s
+Time: 242.007 s | Sensor: 1 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 6.57527 ms
+SLEEP REQUEST | Sensor: 1 | Time: 243 s
+WAKE UP | Sensor: 1 | Time: 300 s
+Time: 302.012 s | Sensor: 1 | Sequence: 5 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 11.5573 ms
+SLEEP REQUEST | Sensor: 1 | Time: 303 s
+BATTERY DEPLETED | Sensor: 1 | Time: 324 s | PHY OFF: 1
+
+===== IOT SERVER RESULTS =====
+Received packets: 6
+Received bytes: 384
+Received alarms: 2
+==============================
+
+Expected packets (without loss): 17
+Actual received packets: 6
+Actual received alarms: 2
+
+===== ENERGY RESULTS =====
+Sensor 1
+Initial energy: 50 J
+Remaining energy: 4.94835 J
+Consumed energy: 45.0516 J
+

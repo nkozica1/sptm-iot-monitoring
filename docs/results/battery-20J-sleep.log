@@ -1,0 +1,41 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+
+===== IOT WIFI SIMULATION =====
+Wi-Fi standard: IEEE 802.11g
+Number of sensors: 1
+Packet size: 64 bytes
+Interval: 60 s
+Sleep mode: ENABLED
+Simulation duration: 1000 s
+Initial energy: 20 J
+Pressure threshold: 4.0 bar
+Server IP: 10.1.2.2
+===============================
+
+IoT server started on port 9000
+Time: 2.01149 s | Sensor: 1 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 11.4853 ms
+SLEEP REQUEST | Sensor: 1 | Time: 3 s
+WAKE UP | Sensor: 1 | Time: 60 s
+Time: 62.0095 s | Sensor: 1 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 9.51227 ms
+SLEEP REQUEST | Sensor: 1 | Time: 63 s
+WAKE UP | Sensor: 1 | Time: 120 s
+Time: 122.008 s | Sensor: 1 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 7.56627 ms
+BATTERY DEPLETED | Sensor: 1 | Time: 122.281 s | PHY OFF: 1
+
+===== IOT SERVER RESULTS =====
+Received packets: 3
+Received bytes: 192
+Received alarms: 0
+==============================
+
+Expected packets (without loss): 17
+Actual received packets: 3
+Actual received alarms: 0
+
+===== ENERGY RESULTS =====
+Sensor 1
+Initial energy: 20 J
+Remaining energy: 1.92408 J
+Consumed energy: 18.0759 J
+
