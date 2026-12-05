@@ -1,0 +1,32 @@
+--- a/src/wifi/model/wifi-radio-energy-model.cc
++++ b/src/wifi/model/wifi-radio-energy-model.cc
+@@ -119,7 +119,7 @@
+     NS_LOG_FUNCTION(this << source);
+     NS_ASSERT(source);
+     m_source = source;
+-    m_switchToOffEvent.Cancel();
++    Simulator::Remove(m_switchToOffEvent);
+     Time durationToOff = GetMaximumTimeInState(m_currentState);
+     m_switchToOffEvent = Simulator::Schedule(durationToOff,
+                                              &WifiRadioEnergyModel::ChangeState,
+@@ -303,9 +303,9 @@
+ 
+     if (newPhyState != WifiPhyState::OFF)
+     {
+-        m_switchToOffEvent.Cancel();
++        Simulator::Remove(m_switchToOffEvent);
+         Time durationToOff = GetMaximumTimeInState(newPhyState);
+-        m_switchToOffEvent.Cancel();
++        Simulator::Remove(m_switchToOffEvent);
+         m_switchToOffEvent = Simulator::Schedule(durationToOff,
+                                                  &WifiRadioEnergyModel::ChangeState,
+                                                  this,
+@@ -380,7 +380,7 @@
+     NS_LOG_DEBUG("WifiRadioEnergyModel:Energy is changed!");
+     if (m_currentState != WifiPhyState::OFF)
+     {
+-        m_switchToOffEvent.Cancel();
++        Simulator::Remove(m_switchToOffEvent);
+         Time durationToOff = GetMaximumTimeInState(m_currentState);
+         m_switchToOffEvent = Simulator::Schedule(durationToOff,
+                                                  &WifiRadioEnergyModel::ChangeState,

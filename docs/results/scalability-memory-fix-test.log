@@ -1,0 +1,609 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+
+===== IOT WIFI SIMULATION =====
+Wi-Fi standard: IEEE 802.11g
+Number of sensors: 5
+Packet size: 64 bytes
+Interval: 1 s
+Sleep mode: DISABLED
+Simulation duration: 60 s
+Initial energy: 100 J
+Pressure threshold: 4.0 bar
+Server IP: 10.1.2.2
+===============================
+
+IoT server started on port 9000
+Time: 2 s | Sensor: 1 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 2.01151 s | Sensor: 1 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 11.5124 ms
+Time: 2.18 s | Sensor: 2 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 2.18852 s | Sensor: 2 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 8.52137 ms
+Time: 2.36 s | Sensor: 3 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 2.37146 s | Sensor: 3 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 11.4584 ms
+Time: 2.54 s | Sensor: 4 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 2.55253 s | Sensor: 4 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 12.5304 ms
+Time: 2.72 s | Sensor: 5 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 2.72958 s | Sensor: 5 | Sequence: 0 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 9.5842 ms
+Time: 3 s | Sensor: 1 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 3.00231 s | Sensor: 1 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 3.18 s | Sensor: 2 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 3.18231 s | Sensor: 2 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 3.36 s | Sensor: 3 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 3.36231 s | Sensor: 3 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 3.54 s | Sensor: 4 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 3.54231 s | Sensor: 4 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 3.72 s | Sensor: 5 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 3.72231 s | Sensor: 5 | Sequence: 1 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 4 s | Sensor: 1 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 4.00231 s | Sensor: 1 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 4.18 s | Sensor: 2 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 4.18231 s | Sensor: 2 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 4.36 s | Sensor: 3 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 4.36231 s | Sensor: 3 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 4.54 s | Sensor: 4 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 4.54231 s | Sensor: 4 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 4.72 s | Sensor: 5 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 4.72231 s | Sensor: 5 | Sequence: 2 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 5 s | Sensor: 1 | Sequence: 3 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 5.00231 s | Sensor: 1 | Sequence: 3 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 5.18 s | Sensor: 2 | Sequence: 3 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 5.18231 s | Sensor: 2 | Sequence: 3 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 5.36 s | Sensor: 3 | Sequence: 3 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 5.36231 s | Sensor: 3 | Sequence: 3 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 5.54 s | Sensor: 4 | Sequence: 3 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 5.54231 s | Sensor: 4 | Sequence: 3 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 5.72 s | Sensor: 5 | Sequence: 3 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 5.72231 s | Sensor: 5 | Sequence: 3 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 6 s | Sensor: 1 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 6.00231 s | Sensor: 1 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 6.18 s | Sensor: 2 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 6.18231 s | Sensor: 2 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 6.36 s | Sensor: 3 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 6.36231 s | Sensor: 3 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 6.54 s | Sensor: 4 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 6.54231 s | Sensor: 4 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 6.72 s | Sensor: 5 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 6.72231 s | Sensor: 5 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 7 s | Sensor: 1 | Sequence: 5 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 7.00231 s | Sensor: 1 | Sequence: 5 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 7.18 s | Sensor: 2 | Sequence: 5 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 7.18231 s | Sensor: 2 | Sequence: 5 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 7.36 s | Sensor: 3 | Sequence: 5 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 7.36231 s | Sensor: 3 | Sequence: 5 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 7.54 s | Sensor: 4 | Sequence: 5 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 7.54231 s | Sensor: 4 | Sequence: 5 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 7.72 s | Sensor: 5 | Sequence: 5 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 7.72231 s | Sensor: 5 | Sequence: 5 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 8 s | Sensor: 1 | Sequence: 6 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 8.00231 s | Sensor: 1 | Sequence: 6 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 8.18 s | Sensor: 2 | Sequence: 6 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 8.18231 s | Sensor: 2 | Sequence: 6 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 8.36 s | Sensor: 3 | Sequence: 6 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 8.36231 s | Sensor: 3 | Sequence: 6 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 8.54 s | Sensor: 4 | Sequence: 6 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 8.54231 s | Sensor: 4 | Sequence: 6 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 8.72 s | Sensor: 5 | Sequence: 6 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 8.72231 s | Sensor: 5 | Sequence: 6 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 9 s | Sensor: 1 | Sequence: 7 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 9.00231 s | Sensor: 1 | Sequence: 7 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 9.18 s | Sensor: 2 | Sequence: 7 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 9.18231 s | Sensor: 2 | Sequence: 7 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 9.36 s | Sensor: 3 | Sequence: 7 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 9.36231 s | Sensor: 3 | Sequence: 7 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 9.54 s | Sensor: 4 | Sequence: 7 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 9.54231 s | Sensor: 4 | Sequence: 7 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 9.72 s | Sensor: 5 | Sequence: 7 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 9.72231 s | Sensor: 5 | Sequence: 7 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 10 s | Sensor: 1 | Sequence: 8 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 10.0023 s | Sensor: 1 | Sequence: 8 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 10.18 s | Sensor: 2 | Sequence: 8 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 10.1823 s | Sensor: 2 | Sequence: 8 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 10.36 s | Sensor: 3 | Sequence: 8 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 10.3623 s | Sensor: 3 | Sequence: 8 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 10.54 s | Sensor: 4 | Sequence: 8 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 10.5423 s | Sensor: 4 | Sequence: 8 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 10.72 s | Sensor: 5 | Sequence: 8 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 10.7223 s | Sensor: 5 | Sequence: 8 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 11 s | Sensor: 1 | Sequence: 9 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 11.0023 s | Sensor: 1 | Sequence: 9 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 11.18 s | Sensor: 2 | Sequence: 9 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 11.1823 s | Sensor: 2 | Sequence: 9 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 11.36 s | Sensor: 3 | Sequence: 9 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 11.3623 s | Sensor: 3 | Sequence: 9 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 11.54 s | Sensor: 4 | Sequence: 9 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 11.5423 s | Sensor: 4 | Sequence: 9 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 11.72 s | Sensor: 5 | Sequence: 9 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 11.7223 s | Sensor: 5 | Sequence: 9 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 12 s | Sensor: 1 | Sequence: 10 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 12.0023 s | Sensor: 1 | Sequence: 10 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 12.18 s | Sensor: 2 | Sequence: 10 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 12.1823 s | Sensor: 2 | Sequence: 10 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 12.36 s | Sensor: 3 | Sequence: 10 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 12.3623 s | Sensor: 3 | Sequence: 10 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 12.54 s | Sensor: 4 | Sequence: 10 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 12.5423 s | Sensor: 4 | Sequence: 10 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 12.72 s | Sensor: 5 | Sequence: 10 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 12.7223 s | Sensor: 5 | Sequence: 10 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 13 s | Sensor: 1 | Sequence: 11 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 13.0024 s | Sensor: 1 | Sequence: 11 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.44436 ms
+Time: 13.18 s | Sensor: 2 | Sequence: 11 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 13.1823 s | Sensor: 2 | Sequence: 11 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 13.36 s | Sensor: 3 | Sequence: 11 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 13.3623 s | Sensor: 3 | Sequence: 11 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 13.54 s | Sensor: 4 | Sequence: 11 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 13.5423 s | Sensor: 4 | Sequence: 11 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 13.72 s | Sensor: 5 | Sequence: 11 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 13.7223 s | Sensor: 5 | Sequence: 11 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 14 s | Sensor: 1 | Sequence: 12 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 14.0023 s | Sensor: 1 | Sequence: 12 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 14.18 s | Sensor: 2 | Sequence: 12 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 14.1823 s | Sensor: 2 | Sequence: 12 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 14.36 s | Sensor: 3 | Sequence: 12 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 14.3623 s | Sensor: 3 | Sequence: 12 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 14.54 s | Sensor: 4 | Sequence: 12 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 14.5423 s | Sensor: 4 | Sequence: 12 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 14.72 s | Sensor: 5 | Sequence: 12 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 14.7223 s | Sensor: 5 | Sequence: 12 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 15 s | Sensor: 1 | Sequence: 13 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 15.0023 s | Sensor: 1 | Sequence: 13 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 15.18 s | Sensor: 2 | Sequence: 13 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 15.1823 s | Sensor: 2 | Sequence: 13 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 15.36 s | Sensor: 3 | Sequence: 13 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 15.3623 s | Sensor: 3 | Sequence: 13 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 15.54 s | Sensor: 4 | Sequence: 13 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 15.5423 s | Sensor: 4 | Sequence: 13 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 15.72 s | Sensor: 5 | Sequence: 13 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 15.7223 s | Sensor: 5 | Sequence: 13 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 16 s | Sensor: 1 | Sequence: 14 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 16.0023 s | Sensor: 1 | Sequence: 14 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 16.18 s | Sensor: 2 | Sequence: 14 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 16.1823 s | Sensor: 2 | Sequence: 14 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 16.36 s | Sensor: 3 | Sequence: 14 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 16.3623 s | Sensor: 3 | Sequence: 14 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 16.54 s | Sensor: 4 | Sequence: 14 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 16.5423 s | Sensor: 4 | Sequence: 14 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 16.72 s | Sensor: 5 | Sequence: 14 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 16.7223 s | Sensor: 5 | Sequence: 14 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 17 s | Sensor: 1 | Sequence: 15 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 17.0023 s | Sensor: 1 | Sequence: 15 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 17.18 s | Sensor: 2 | Sequence: 15 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 17.1823 s | Sensor: 2 | Sequence: 15 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 17.36 s | Sensor: 3 | Sequence: 15 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 17.3623 s | Sensor: 3 | Sequence: 15 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 17.54 s | Sensor: 4 | Sequence: 15 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 17.5423 s | Sensor: 4 | Sequence: 15 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 17.72 s | Sensor: 5 | Sequence: 15 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 17.7223 s | Sensor: 5 | Sequence: 15 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 18 s | Sensor: 1 | Sequence: 16 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 18.0023 s | Sensor: 1 | Sequence: 16 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 18.18 s | Sensor: 2 | Sequence: 16 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 18.1823 s | Sensor: 2 | Sequence: 16 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 18.36 s | Sensor: 3 | Sequence: 16 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 18.3623 s | Sensor: 3 | Sequence: 16 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 18.54 s | Sensor: 4 | Sequence: 16 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 18.5423 s | Sensor: 4 | Sequence: 16 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 18.72 s | Sensor: 5 | Sequence: 16 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 18.7223 s | Sensor: 5 | Sequence: 16 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 19 s | Sensor: 1 | Sequence: 17 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 19.0023 s | Sensor: 1 | Sequence: 17 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 19.18 s | Sensor: 2 | Sequence: 17 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 19.1823 s | Sensor: 2 | Sequence: 17 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 19.36 s | Sensor: 3 | Sequence: 17 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 19.3623 s | Sensor: 3 | Sequence: 17 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 19.54 s | Sensor: 4 | Sequence: 17 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 19.5423 s | Sensor: 4 | Sequence: 17 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 19.72 s | Sensor: 5 | Sequence: 17 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 19.7223 s | Sensor: 5 | Sequence: 17 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 20 s | Sensor: 1 | Sequence: 18 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 20.0023 s | Sensor: 1 | Sequence: 18 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 20.18 s | Sensor: 2 | Sequence: 18 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 20.1823 s | Sensor: 2 | Sequence: 18 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 20.36 s | Sensor: 3 | Sequence: 18 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 20.3623 s | Sensor: 3 | Sequence: 18 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 20.54 s | Sensor: 4 | Sequence: 18 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 20.5423 s | Sensor: 4 | Sequence: 18 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 20.72 s | Sensor: 5 | Sequence: 18 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 20.7223 s | Sensor: 5 | Sequence: 18 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 21 s | Sensor: 1 | Sequence: 19 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 21.0023 s | Sensor: 1 | Sequence: 19 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 21.18 s | Sensor: 2 | Sequence: 19 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 21.1823 s | Sensor: 2 | Sequence: 19 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 21.36 s | Sensor: 3 | Sequence: 19 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 21.3623 s | Sensor: 3 | Sequence: 19 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 21.54 s | Sensor: 4 | Sequence: 19 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 21.5423 s | Sensor: 4 | Sequence: 19 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 21.72 s | Sensor: 5 | Sequence: 19 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 21.7223 s | Sensor: 5 | Sequence: 19 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 22 s | Sensor: 1 | Sequence: 20 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 22.0023 s | Sensor: 1 | Sequence: 20 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 22.18 s | Sensor: 2 | Sequence: 20 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 22.1823 s | Sensor: 2 | Sequence: 20 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 22.36 s | Sensor: 3 | Sequence: 20 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 22.3623 s | Sensor: 3 | Sequence: 20 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 22.54 s | Sensor: 4 | Sequence: 20 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 22.5423 s | Sensor: 4 | Sequence: 20 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 22.72 s | Sensor: 5 | Sequence: 20 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 22.7223 s | Sensor: 5 | Sequence: 20 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 23 s | Sensor: 1 | Sequence: 21 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 23.0023 s | Sensor: 1 | Sequence: 21 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 23.18 s | Sensor: 2 | Sequence: 21 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 23.1823 s | Sensor: 2 | Sequence: 21 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 23.36 s | Sensor: 3 | Sequence: 21 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 23.3623 s | Sensor: 3 | Sequence: 21 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 23.54 s | Sensor: 4 | Sequence: 21 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 23.5423 s | Sensor: 4 | Sequence: 21 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 23.72 s | Sensor: 5 | Sequence: 21 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 23.7223 s | Sensor: 5 | Sequence: 21 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 24 s | Sensor: 1 | Sequence: 22 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 24.0023 s | Sensor: 1 | Sequence: 22 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 24.18 s | Sensor: 2 | Sequence: 22 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 24.1823 s | Sensor: 2 | Sequence: 22 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 24.36 s | Sensor: 3 | Sequence: 22 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 24.3623 s | Sensor: 3 | Sequence: 22 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 24.54 s | Sensor: 4 | Sequence: 22 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 24.5423 s | Sensor: 4 | Sequence: 22 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 24.72 s | Sensor: 5 | Sequence: 22 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 24.7223 s | Sensor: 5 | Sequence: 22 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 25 s | Sensor: 1 | Sequence: 23 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 25.0023 s | Sensor: 1 | Sequence: 23 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 25.18 s | Sensor: 2 | Sequence: 23 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 25.1823 s | Sensor: 2 | Sequence: 23 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 25.36 s | Sensor: 3 | Sequence: 23 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 25.3623 s | Sensor: 3 | Sequence: 23 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 25.54 s | Sensor: 4 | Sequence: 23 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 25.5423 s | Sensor: 4 | Sequence: 23 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 25.72 s | Sensor: 5 | Sequence: 23 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 25.7223 s | Sensor: 5 | Sequence: 23 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 26 s | Sensor: 1 | Sequence: 24 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 26.0023 s | Sensor: 1 | Sequence: 24 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 26.18 s | Sensor: 2 | Sequence: 24 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 26.1823 s | Sensor: 2 | Sequence: 24 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 26.36 s | Sensor: 3 | Sequence: 24 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 26.3623 s | Sensor: 3 | Sequence: 24 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 26.54 s | Sensor: 4 | Sequence: 24 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 26.5423 s | Sensor: 4 | Sequence: 24 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 26.72 s | Sensor: 5 | Sequence: 24 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 26.7223 s | Sensor: 5 | Sequence: 24 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 27 s | Sensor: 1 | Sequence: 25 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 27.0023 s | Sensor: 1 | Sequence: 25 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 27.18 s | Sensor: 2 | Sequence: 25 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 27.1823 s | Sensor: 2 | Sequence: 25 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 27.36 s | Sensor: 3 | Sequence: 25 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 27.3623 s | Sensor: 3 | Sequence: 25 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 27.54 s | Sensor: 4 | Sequence: 25 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 27.5423 s | Sensor: 4 | Sequence: 25 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 27.72 s | Sensor: 5 | Sequence: 25 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 27.7223 s | Sensor: 5 | Sequence: 25 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 28 s | Sensor: 1 | Sequence: 26 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 28.0023 s | Sensor: 1 | Sequence: 26 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 28.18 s | Sensor: 2 | Sequence: 26 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 28.1823 s | Sensor: 2 | Sequence: 26 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 28.36 s | Sensor: 3 | Sequence: 26 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 28.3625 s | Sensor: 3 | Sequence: 26 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.45336 ms
+Time: 28.54 s | Sensor: 4 | Sequence: 26 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 28.5423 s | Sensor: 4 | Sequence: 26 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 28.72 s | Sensor: 5 | Sequence: 26 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 28.7223 s | Sensor: 5 | Sequence: 26 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 29 s | Sensor: 1 | Sequence: 27 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 29.0023 s | Sensor: 1 | Sequence: 27 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 29.18 s | Sensor: 2 | Sequence: 27 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 29.1823 s | Sensor: 2 | Sequence: 27 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 29.36 s | Sensor: 3 | Sequence: 27 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 29.3623 s | Sensor: 3 | Sequence: 27 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 29.54 s | Sensor: 4 | Sequence: 27 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 29.5423 s | Sensor: 4 | Sequence: 27 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 29.72 s | Sensor: 5 | Sequence: 27 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 29.7223 s | Sensor: 5 | Sequence: 27 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 30 s | Sensor: 1 | Sequence: 28 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 30.0023 s | Sensor: 1 | Sequence: 28 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 30.18 s | Sensor: 2 | Sequence: 28 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 30.1823 s | Sensor: 2 | Sequence: 28 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 30.36 s | Sensor: 3 | Sequence: 28 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 30.3623 s | Sensor: 3 | Sequence: 28 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 30.54 s | Sensor: 4 | Sequence: 28 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 30.5423 s | Sensor: 4 | Sequence: 28 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 30.72 s | Sensor: 5 | Sequence: 28 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 30.7223 s | Sensor: 5 | Sequence: 28 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 31 s | Sensor: 1 | Sequence: 29 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 31.0023 s | Sensor: 1 | Sequence: 29 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 31.18 s | Sensor: 2 | Sequence: 29 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 31.1823 s | Sensor: 2 | Sequence: 29 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 31.36 s | Sensor: 3 | Sequence: 29 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 31.3623 s | Sensor: 3 | Sequence: 29 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 31.54 s | Sensor: 4 | Sequence: 29 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 31.5423 s | Sensor: 4 | Sequence: 29 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 31.72 s | Sensor: 5 | Sequence: 29 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 31.7223 s | Sensor: 5 | Sequence: 29 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 32 s | Sensor: 1 | Sequence: 30 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 32.0023 s | Sensor: 1 | Sequence: 30 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 32.18 s | Sensor: 2 | Sequence: 30 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 32.1823 s | Sensor: 2 | Sequence: 30 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 32.36 s | Sensor: 3 | Sequence: 30 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 32.3623 s | Sensor: 3 | Sequence: 30 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 32.54 s | Sensor: 4 | Sequence: 30 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 32.5423 s | Sensor: 4 | Sequence: 30 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 32.72 s | Sensor: 5 | Sequence: 30 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 32.7223 s | Sensor: 5 | Sequence: 30 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 33 s | Sensor: 1 | Sequence: 31 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 33.0023 s | Sensor: 1 | Sequence: 31 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 33.18 s | Sensor: 2 | Sequence: 31 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 33.1823 s | Sensor: 2 | Sequence: 31 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 33.36 s | Sensor: 3 | Sequence: 31 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 33.3623 s | Sensor: 3 | Sequence: 31 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 33.54 s | Sensor: 4 | Sequence: 31 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 33.5423 s | Sensor: 4 | Sequence: 31 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 33.72 s | Sensor: 5 | Sequence: 31 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 33.7223 s | Sensor: 5 | Sequence: 31 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 34 s | Sensor: 1 | Sequence: 32 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 34.0023 s | Sensor: 1 | Sequence: 32 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 34.18 s | Sensor: 2 | Sequence: 32 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 34.1823 s | Sensor: 2 | Sequence: 32 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 34.36 s | Sensor: 3 | Sequence: 32 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 34.3623 s | Sensor: 3 | Sequence: 32 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 34.54 s | Sensor: 4 | Sequence: 32 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 34.5423 s | Sensor: 4 | Sequence: 32 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 34.72 s | Sensor: 5 | Sequence: 32 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 34.7223 s | Sensor: 5 | Sequence: 32 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 35 s | Sensor: 1 | Sequence: 33 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 35.0023 s | Sensor: 1 | Sequence: 33 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 35.18 s | Sensor: 2 | Sequence: 33 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 35.1823 s | Sensor: 2 | Sequence: 33 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 35.36 s | Sensor: 3 | Sequence: 33 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 35.3623 s | Sensor: 3 | Sequence: 33 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 35.54 s | Sensor: 4 | Sequence: 33 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 35.5423 s | Sensor: 4 | Sequence: 33 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 35.72 s | Sensor: 5 | Sequence: 33 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 35.7223 s | Sensor: 5 | Sequence: 33 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 36 s | Sensor: 1 | Sequence: 34 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 36.0023 s | Sensor: 1 | Sequence: 34 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 36.18 s | Sensor: 2 | Sequence: 34 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 36.1823 s | Sensor: 2 | Sequence: 34 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 36.36 s | Sensor: 3 | Sequence: 34 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 36.3623 s | Sensor: 3 | Sequence: 34 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 36.54 s | Sensor: 4 | Sequence: 34 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 36.5423 s | Sensor: 4 | Sequence: 34 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 36.72 s | Sensor: 5 | Sequence: 34 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 36.7223 s | Sensor: 5 | Sequence: 34 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 37 s | Sensor: 1 | Sequence: 35 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 37.0023 s | Sensor: 1 | Sequence: 35 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 37.18 s | Sensor: 2 | Sequence: 35 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 37.1823 s | Sensor: 2 | Sequence: 35 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 37.36 s | Sensor: 3 | Sequence: 35 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 37.3623 s | Sensor: 3 | Sequence: 35 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 37.54 s | Sensor: 4 | Sequence: 35 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 37.5423 s | Sensor: 4 | Sequence: 35 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 37.72 s | Sensor: 5 | Sequence: 35 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 37.7223 s | Sensor: 5 | Sequence: 35 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 38 s | Sensor: 1 | Sequence: 36 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 38.0023 s | Sensor: 1 | Sequence: 36 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 38.18 s | Sensor: 2 | Sequence: 36 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 38.1823 s | Sensor: 2 | Sequence: 36 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 38.36 s | Sensor: 3 | Sequence: 36 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 38.3623 s | Sensor: 3 | Sequence: 36 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 38.54 s | Sensor: 4 | Sequence: 36 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 38.5423 s | Sensor: 4 | Sequence: 36 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 38.72 s | Sensor: 5 | Sequence: 36 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 38.7223 s | Sensor: 5 | Sequence: 36 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 39 s | Sensor: 1 | Sequence: 37 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 39.0023 s | Sensor: 1 | Sequence: 37 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 39.18 s | Sensor: 2 | Sequence: 37 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 39.1823 s | Sensor: 2 | Sequence: 37 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 39.36 s | Sensor: 3 | Sequence: 37 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 39.3623 s | Sensor: 3 | Sequence: 37 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 39.54 s | Sensor: 4 | Sequence: 37 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 39.5423 s | Sensor: 4 | Sequence: 37 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 39.72 s | Sensor: 5 | Sequence: 37 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 39.7223 s | Sensor: 5 | Sequence: 37 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 40 s | Sensor: 1 | Sequence: 38 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 40.0023 s | Sensor: 1 | Sequence: 38 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 40.18 s | Sensor: 2 | Sequence: 38 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 40.1823 s | Sensor: 2 | Sequence: 38 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 40.36 s | Sensor: 3 | Sequence: 38 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 40.3623 s | Sensor: 3 | Sequence: 38 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 40.54 s | Sensor: 4 | Sequence: 38 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 40.5423 s | Sensor: 4 | Sequence: 38 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 40.72 s | Sensor: 5 | Sequence: 38 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 40.7223 s | Sensor: 5 | Sequence: 38 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 41 s | Sensor: 1 | Sequence: 39 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 41.0023 s | Sensor: 1 | Sequence: 39 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 41.18 s | Sensor: 2 | Sequence: 39 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 41.1823 s | Sensor: 2 | Sequence: 39 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 41.36 s | Sensor: 3 | Sequence: 39 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 41.3623 s | Sensor: 3 | Sequence: 39 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 41.54 s | Sensor: 4 | Sequence: 39 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 41.5423 s | Sensor: 4 | Sequence: 39 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 41.72 s | Sensor: 5 | Sequence: 39 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 41.7223 s | Sensor: 5 | Sequence: 39 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 42 s | Sensor: 1 | Sequence: 40 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 42.0023 s | Sensor: 1 | Sequence: 40 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 42.18 s | Sensor: 2 | Sequence: 40 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 42.1823 s | Sensor: 2 | Sequence: 40 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 42.36 s | Sensor: 3 | Sequence: 40 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 42.3623 s | Sensor: 3 | Sequence: 40 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 42.54 s | Sensor: 4 | Sequence: 40 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 42.5423 s | Sensor: 4 | Sequence: 40 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 42.72 s | Sensor: 5 | Sequence: 40 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 42.7223 s | Sensor: 5 | Sequence: 40 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 43 s | Sensor: 1 | Sequence: 41 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 43.0023 s | Sensor: 1 | Sequence: 41 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 43.18 s | Sensor: 2 | Sequence: 41 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 43.1823 s | Sensor: 2 | Sequence: 41 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 43.36 s | Sensor: 3 | Sequence: 41 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 43.3623 s | Sensor: 3 | Sequence: 41 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 43.54 s | Sensor: 4 | Sequence: 41 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 43.5423 s | Sensor: 4 | Sequence: 41 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 43.72 s | Sensor: 5 | Sequence: 41 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 43.7225 s | Sensor: 5 | Sequence: 41 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.4982 ms
+Time: 44 s | Sensor: 1 | Sequence: 42 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 44.0023 s | Sensor: 1 | Sequence: 42 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 44.18 s | Sensor: 2 | Sequence: 42 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 44.1823 s | Sensor: 2 | Sequence: 42 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 44.36 s | Sensor: 3 | Sequence: 42 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 44.3623 s | Sensor: 3 | Sequence: 42 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 44.54 s | Sensor: 4 | Sequence: 42 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 44.5423 s | Sensor: 4 | Sequence: 42 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 44.72 s | Sensor: 5 | Sequence: 42 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 44.7223 s | Sensor: 5 | Sequence: 42 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 45 s | Sensor: 1 | Sequence: 43 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 45.0023 s | Sensor: 1 | Sequence: 43 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 45.18 s | Sensor: 2 | Sequence: 43 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 45.1823 s | Sensor: 2 | Sequence: 43 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 45.36 s | Sensor: 3 | Sequence: 43 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 45.3623 s | Sensor: 3 | Sequence: 43 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 45.54 s | Sensor: 4 | Sequence: 43 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 45.5423 s | Sensor: 4 | Sequence: 43 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 45.72 s | Sensor: 5 | Sequence: 43 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 45.7223 s | Sensor: 5 | Sequence: 43 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 46 s | Sensor: 1 | Sequence: 44 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 46.0023 s | Sensor: 1 | Sequence: 44 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 46.18 s | Sensor: 2 | Sequence: 44 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 46.1823 s | Sensor: 2 | Sequence: 44 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 46.36 s | Sensor: 3 | Sequence: 44 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 46.3623 s | Sensor: 3 | Sequence: 44 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 46.54 s | Sensor: 4 | Sequence: 44 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 46.5423 s | Sensor: 4 | Sequence: 44 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 46.72 s | Sensor: 5 | Sequence: 44 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 46.7223 s | Sensor: 5 | Sequence: 44 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 47 s | Sensor: 1 | Sequence: 45 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 47.0023 s | Sensor: 1 | Sequence: 45 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 47.18 s | Sensor: 2 | Sequence: 45 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 47.1823 s | Sensor: 2 | Sequence: 45 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 47.36 s | Sensor: 3 | Sequence: 45 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 47.3623 s | Sensor: 3 | Sequence: 45 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 47.54 s | Sensor: 4 | Sequence: 45 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 47.5423 s | Sensor: 4 | Sequence: 45 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 47.72 s | Sensor: 5 | Sequence: 45 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 47.7223 s | Sensor: 5 | Sequence: 45 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 48 s | Sensor: 1 | Sequence: 46 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 48.0023 s | Sensor: 1 | Sequence: 46 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 48.18 s | Sensor: 2 | Sequence: 46 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 48.1823 s | Sensor: 2 | Sequence: 46 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 48.36 s | Sensor: 3 | Sequence: 46 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 48.3623 s | Sensor: 3 | Sequence: 46 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 48.54 s | Sensor: 4 | Sequence: 46 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 48.5423 s | Sensor: 4 | Sequence: 46 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 48.72 s | Sensor: 5 | Sequence: 46 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 48.7223 s | Sensor: 5 | Sequence: 46 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 49 s | Sensor: 1 | Sequence: 47 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 49.0023 s | Sensor: 1 | Sequence: 47 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 49.18 s | Sensor: 2 | Sequence: 47 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 49.1823 s | Sensor: 2 | Sequence: 47 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 49.36 s | Sensor: 3 | Sequence: 47 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 49.3623 s | Sensor: 3 | Sequence: 47 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 49.54 s | Sensor: 4 | Sequence: 47 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 49.5423 s | Sensor: 4 | Sequence: 47 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 49.72 s | Sensor: 5 | Sequence: 47 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 49.7223 s | Sensor: 5 | Sequence: 47 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 50 s | Sensor: 1 | Sequence: 48 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 50.0023 s | Sensor: 1 | Sequence: 48 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 50.18 s | Sensor: 2 | Sequence: 48 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 50.1823 s | Sensor: 2 | Sequence: 48 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 50.36 s | Sensor: 3 | Sequence: 48 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 50.3623 s | Sensor: 3 | Sequence: 48 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 50.54 s | Sensor: 4 | Sequence: 48 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 50.5423 s | Sensor: 4 | Sequence: 48 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 50.72 s | Sensor: 5 | Sequence: 48 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 50.7223 s | Sensor: 5 | Sequence: 48 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 51 s | Sensor: 1 | Sequence: 49 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 51.0023 s | Sensor: 1 | Sequence: 49 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 51.18 s | Sensor: 2 | Sequence: 49 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 51.1823 s | Sensor: 2 | Sequence: 49 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 51.36 s | Sensor: 3 | Sequence: 49 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 51.3623 s | Sensor: 3 | Sequence: 49 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 51.54 s | Sensor: 4 | Sequence: 49 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 51.5423 s | Sensor: 4 | Sequence: 49 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 51.72 s | Sensor: 5 | Sequence: 49 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 51.7223 s | Sensor: 5 | Sequence: 49 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 52 s | Sensor: 1 | Sequence: 50 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 52.0023 s | Sensor: 1 | Sequence: 50 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 52.18 s | Sensor: 2 | Sequence: 50 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 52.1823 s | Sensor: 2 | Sequence: 50 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 52.36 s | Sensor: 3 | Sequence: 50 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 52.3623 s | Sensor: 3 | Sequence: 50 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 52.54 s | Sensor: 4 | Sequence: 50 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 52.5423 s | Sensor: 4 | Sequence: 50 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 52.72 s | Sensor: 5 | Sequence: 50 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 52.7223 s | Sensor: 5 | Sequence: 50 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 53 s | Sensor: 1 | Sequence: 51 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 53.0023 s | Sensor: 1 | Sequence: 51 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 53.18 s | Sensor: 2 | Sequence: 51 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 53.1823 s | Sensor: 2 | Sequence: 51 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 53.36 s | Sensor: 3 | Sequence: 51 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 53.3623 s | Sensor: 3 | Sequence: 51 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 53.54 s | Sensor: 4 | Sequence: 51 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 53.5423 s | Sensor: 4 | Sequence: 51 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 53.72 s | Sensor: 5 | Sequence: 51 | Pressure: 3.4 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 53.7223 s | Sensor: 5 | Sequence: 51 | Pressure: 3.4 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 54 s | Sensor: 1 | Sequence: 52 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 54.0023 s | Sensor: 1 | Sequence: 52 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 54.18 s | Sensor: 2 | Sequence: 52 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 54.1823 s | Sensor: 2 | Sequence: 52 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 54.36 s | Sensor: 3 | Sequence: 52 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 54.3623 s | Sensor: 3 | Sequence: 52 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 54.54 s | Sensor: 4 | Sequence: 52 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 54.5423 s | Sensor: 4 | Sequence: 52 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 54.72 s | Sensor: 5 | Sequence: 52 | Pressure: 3.8 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 54.7223 s | Sensor: 5 | Sequence: 52 | Pressure: 3.8 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.3052 ms
+Time: 55 s | Sensor: 1 | Sequence: 53 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 55.0023 s | Sensor: 1 | Sequence: 53 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 55.18 s | Sensor: 2 | Sequence: 53 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 55.1823 s | Sensor: 2 | Sequence: 53 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 55.36 s | Sensor: 3 | Sequence: 53 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 55.3623 s | Sensor: 3 | Sequence: 53 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 55.54 s | Sensor: 4 | Sequence: 53 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 55.5423 s | Sensor: 4 | Sequence: 53 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 55.72 s | Sensor: 5 | Sequence: 53 | Pressure: 4.2 bar | Type: ALARM | Sent: 64 bytes
+Time: 55.7223 s | Sensor: 5 | Sequence: 53 | Pressure: 4.2 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 56 s | Sensor: 1 | Sequence: 54 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 56.0023 s | Sensor: 1 | Sequence: 54 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 56.18 s | Sensor: 2 | Sequence: 54 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 56.1823 s | Sensor: 2 | Sequence: 54 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 56.36 s | Sensor: 3 | Sequence: 54 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 56.3623 s | Sensor: 3 | Sequence: 54 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30528 ms
+Time: 56.54 s | Sensor: 4 | Sequence: 54 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 56.5423 s | Sensor: 4 | Sequence: 54 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.30526 ms
+Time: 56.72 s | Sensor: 5 | Sequence: 54 | Pressure: 4.6 bar | Type: ALARM | Sent: 64 bytes
+Time: 56.7223 s | Sensor: 5 | Sequence: 54 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 2.3052 ms
+Time: 57 s | Sensor: 1 | Sequence: 55 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 57.0023 s | Sensor: 1 | Sequence: 55 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+Time: 57.18 s | Sensor: 2 | Sequence: 55 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 57.1823 s | Sensor: 2 | Sequence: 55 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30526 ms
+Time: 57.36 s | Sensor: 3 | Sequence: 55 | Pressure: 3 bar | Type: MEASUREMENT | Sent: 64 bytes
+Time: 57.3623 s | Sensor: 3 | Sequence: 55 | Pressure: 3 bar | Type: MEASUREMENT | Size: 64 B | Delay: 2.30528 ms
+
+===== IOT SERVER RESULTS =====
+Received packets: 278
+Received bytes: 17792
+Received alarms: 110
+==============================
+
+Expected packets (without loss): 278
+Actual received packets: 278
+Actual received alarms: 110
+
+===== ENERGY RESULTS =====
+Sensor 1
+Initial energy: 100 J
+Remaining energy: 50.8087 J
+Consumed energy: 49.1913 J
+
+Sensor 2
+Initial energy: 100 J
+Remaining energy: 50.8087 J
+Consumed energy: 49.1913 J
+
+Sensor 3
+Initial energy: 100 J
+Remaining energy: 50.8087 J
+Consumed energy: 49.1913 J
+
+Sensor 4
+Initial energy: 100 J
+Remaining energy: 50.8088 J
+Consumed energy: 49.1912 J
+
+Sensor 5
+Initial energy: 100 J
+Remaining energy: 50.8089 J
+Consumed energy: 49.1911 J
+

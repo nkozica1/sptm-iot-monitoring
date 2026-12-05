@@ -109,6 +109,8 @@ double initialEnergy = 20.0;
                  "Enable Wi-Fi PHY sleep mode",
                  sleepEnabled);
 
+    bool scalability = false;
+    cmd.AddValue("scalability", "Enable scalability scenario", scalability);
     cmd.Parse(argc, argv);
 
     NS_ABORT_MSG_IF(
@@ -259,13 +261,21 @@ DeviceEnergyModelContainer energyModels =
     // 6. Pozicije senzora
     MobilityHelper sensorMobility;
 
+    uint32_t scaleGridWidth = 1;
+    while (scaleGridWidth * scaleGridWidth < numSensors)
+    {
+        scaleGridWidth++;
+    }
+
+    double scaleSpacing = 50.0 / scaleGridWidth;
+
     sensorMobility.SetPositionAllocator(
         "ns3::GridPositionAllocator",
-        "MinX", DoubleValue(0.0),
-        "MinY", DoubleValue(0.0),
-        "DeltaX", DoubleValue(5.0),
-        "DeltaY", DoubleValue(5.0),
-        "GridWidth", UintegerValue(3),
+        "MinX", DoubleValue(scalability ? (numSensors == 1 ? 20.0 : scaleSpacing / 2) : 0.0),
+        "MinY", DoubleValue(scalability ? (numSensors == 1 ? 25.0 : scaleSpacing / 2) : 0.0),
+        "DeltaX", DoubleValue(scalability ? scaleSpacing : 5.0),
+        "DeltaY", DoubleValue(scalability ? scaleSpacing : 5.0),
+        "GridWidth", UintegerValue(scalability ? scaleGridWidth : 3),
         "LayoutType", StringValue("RowFirst")
     );
 
@@ -281,7 +291,8 @@ DeviceEnergyModelContainer energyModels =
     Ptr<ListPositionAllocator> apPosition =
         CreateObject<ListPositionAllocator>();
 
-    apPosition->Add(Vector(5.0, 5.0, 0.0));
+    apPosition->Add(Vector(scalability ? 25.0 : 5.0,
+                           scalability ? 25.0 : 5.0, 0.0));
 
     apMobility.SetPositionAllocator(apPosition);
     apMobility.SetMobilityModel(
@@ -351,12 +362,12 @@ DeviceEnergyModelContainer energyModels =
 
         // Mali vremenski pomak izmedju senzora
         sensor->SetStartTime(
-            Seconds(2.0 + 0.1 * i)
+            Seconds(2.0 + (scalability ? 0.9 * i / numSensors : 0.1 * i))
         );
 
         sensor->SetStopTime(sensorStop);
 
-        Time sensorStart = Seconds(2.0 + 0.1 * i);
+        Time sensorStart = Seconds(2.0 + (scalability ? 0.9 * i / numSensors : 0.1 * i));
 
         int64_t windowNs =
             (sensorStop - sensorStart).GetNanoSeconds();
