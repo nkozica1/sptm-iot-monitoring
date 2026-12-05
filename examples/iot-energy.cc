@@ -1,4 +1,5 @@
 #include "ns3/energy-module.h"
+#include "ns3/applications-module.h"
 #include "ns3/wifi-radio-energy-model-helper.h"
 #include "ns3/core-module.h"
 #include "ns3/network-module.h"
@@ -12,6 +13,7 @@
 #include <cmath>
 #include <fstream>
 #include <iomanip>
+#include <string>
 
 using namespace ns3;
 using namespace ns3::energy;
@@ -111,7 +113,49 @@ double initialEnergy = 20.0;
 
     bool scalability = false;
     cmd.AddValue("scalability", "Enable scalability scenario", scalability);
+    std::string errorModel = "default";
+    std::string mobilityModel = "static";
+
+    cmd.AddValue("errorModel",
+                 "Error model: default, nist, yans",
+                 errorModel);
+
+    cmd.AddValue("mobility",
+                 "Mobility: static, velocity, randomwalk",
+                 mobilityModel);
+
+    uint32_t backgroundKbps = 0;
+
+    cmd.AddValue("backgroundKbps",
+                 "Background UDP rate per sensor in kbps",
+                 backgroundKbps);
+
     cmd.Parse(argc, argv);
+
+    NS_ABORT_MSG_IF(
+        backgroundKbps > 0 &&
+        (!scalability || sleepEnabled),
+        "Background traffic requires scalability without sleep"
+    );
+
+    NS_ABORT_MSG_IF(
+        errorModel != "default" &&
+        errorModel != "nist" &&
+        errorModel != "yans",
+        "Invalid error model"
+    );
+
+    NS_ABORT_MSG_IF(
+        mobilityModel != "static" &&
+        mobilityModel != "velocity" &&
+        mobilityModel != "randomwalk",
+        "Invalid mobility model"
+    );
+
+    NS_ABORT_MSG_IF(
+        mobilityModel != "static" && !scalability,
+        "Mobility tests require scalability mode"
+    );
 
     NS_ABORT_MSG_IF(
         sleepEnabled && interval <= 3.0,
@@ -163,6 +207,15 @@ double initialEnergy = 20.0;
 
     YansWifiPhyHelper phy;
     phy.SetChannel(channel.Create());
+
+    if (errorModel == "nist")
+    {
+        phy.SetErrorRateModel("ns3::NistErrorRateModel");
+    }
+    else if (errorModel == "yans")
+    {
+        phy.SetErrorRateModel("ns3::YansErrorRateModel");
+    }
 
     // IEEE 802.11g
     WifiHelper wifi;
@@ -279,11 +332,48 @@ DeviceEnergyModelContainer energyModels =
         "LayoutType", StringValue("RowFirst")
     );
 
-    sensorMobility.SetMobilityModel(
-        "ns3::ConstantPositionMobilityModel"
-    );
+    if (mobilityModel == "velocity")
+    {
+        sensorMobility.SetMobilityModel(
+            "ns3::ConstantVelocityMobilityModel"
+        );
+    }
+    else if (mobilityModel == "randomwalk")
+    {
+        sensorMobility.SetMobilityModel(
+            "ns3::RandomWalk2dMobilityModel",
+            "Bounds", RectangleValue(Rectangle(0, 50, 0, 50)),
+            "Mode", StringValue("Time"),
+            "Time", TimeValue(Seconds(5)),
+            "Speed", StringValue(
+                "ns3::ConstantRandomVariable[Constant=0.2]"
+            )
+        );
+    }
+    else
+    {
+        sensorMobility.SetMobilityModel(
+            "ns3::ConstantPositionMobilityModel"
+        );
+    }
 
     sensorMobility.Install(sensors);
+
+    if (mobilityModel == "velocity")
+    {
+        for (uint32_t i = 0; i < numSensors; i++)
+        {
+            Ptr<ConstantVelocityMobilityModel> model =
+                sensors.Get(i)->GetObject<
+                    ConstantVelocityMobilityModel>();
+
+            Vector position = model->GetPosition();
+
+            double vx = position.x < 25.0 ? 0.2 : -0.2;
+
+            model->SetVelocity(Vector(vx, 0.0, 0.0));
+        }
+    }
 
     // Pozicija pristupne tacke
     MobilityHelper apMobility;
@@ -409,6 +499,52 @@ DeviceEnergyModelContainer energyModels =
         }
     }
 
+    // Background UDP traffic
+    Ptr<PacketSink> backgroundSink;
+
+    if (backgroundKbps > 0)
+    {
+        uint16_t backgroundPort = 9001;
+
+        PacketSinkHelper sinkHelper(
+            "ns3::UdpSocketFactory",
+            InetSocketAddress(
+                Ipv4Address::GetAny(), backgroundPort)
+        );
+
+        ApplicationContainer sinkApps =
+            sinkHelper.Install(serverNode.Get(0));
+
+        sinkApps.Start(Seconds(0.5));
+        sinkApps.Stop(Seconds(duration - 1.0));
+
+        backgroundSink =
+            DynamicCast<PacketSink>(sinkApps.Get(0));
+
+        OnOffHelper background(
+            "ns3::UdpSocketFactory",
+            InetSocketAddress(
+                p2pInterfaces.GetAddress(1),
+                backgroundPort)
+        );
+
+        background.SetConstantRate(
+            DataRate(
+                static_cast<uint64_t>(backgroundKbps) * 1000
+            ),
+            512
+        );
+
+        for (uint32_t i = 0; i < numSensors; i++)
+        {
+            ApplicationContainer apps =
+                background.Install(sensors.Get(i));
+
+            apps.Start(Seconds(3.0 + 0.01 * i));
+            apps.Stop(sensorStop);
+        }
+    }
+
     // 11. Informacije o simulaciji
     std::cout << "\n===== IOT WIFI SIMULATION =====\n"
               << "Wi-Fi standard: IEEE 802.11g\n"
@@ -426,8 +562,23 @@ DeviceEnergyModelContainer energyModels =
               << "===============================\n\n";
 
     // 12. Pokretanje simulacije
+    std::cout << "Error model: " << errorModel << "\n"
+              << "Mobility model: " << mobilityModel
+              << std::endl;
+
     Simulator::Stop(Seconds(duration));
     Simulator::Run();
+
+    std::cout << "Background offered rate: "
+              << backgroundKbps * numSensors
+              << " kbps\n";
+
+    if (backgroundSink)
+    {
+        std::cout << "Background received bytes: "
+                  << backgroundSink->GetTotalRx()
+                  << std::endl;
+    }
 
     std::cout
         << "\nExpected packets (without loss): "

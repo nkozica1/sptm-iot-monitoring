@@ -7,6 +7,7 @@ build_lib_example(
     NAME iot-energy
     SOURCE_FILES iot-energy.cc
     LIBRARIES_TO_LINK
+        ${libapplications}
         ${libsptm-iot-monitoring}
         ${libenergy}
         ${libwifi}
