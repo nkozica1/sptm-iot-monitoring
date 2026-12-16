@@ -60,3 +60,13 @@ build_lib_example(
         ${libpoint-to-point}
         ${libinternet}
 )
+
+build_lib_example(
+    NAME iot-energy-validation
+    SOURCE_FILES iot-energy-validation.cc
+    LIBRARIES_TO_LINK
+        ${libsptm-iot-monitoring}
+        ${libcore}
+        ${libnetwork}
+        ${libenergy}
+)
