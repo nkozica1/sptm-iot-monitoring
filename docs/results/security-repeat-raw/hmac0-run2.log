@@ -1,0 +1,161 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+
+===== IOT WIFI SIMULATION =====
+Wi-Fi standard: IEEE 802.11g
+Number of sensors: 3
+Packet size: 64 bytes
+Interval: 60 s
+Sleep mode: ENABLED
+Simulation duration: 305 s
+Initial energy: 1200 J
+Pressure threshold: 4.0 bar
+Server IP: 10.1.2.2
+===============================
+
+IoT server started on port 9000
+Time: 2.00954 s | Sensor: 1 | Sequence: 0 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 9.53927 ms
+Time: 2.10458 s | Sensor: 2 | Sequence: 0 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 4.58425 ms
+Time: 2.20556 s | Sensor: 3 | Sequence: 0 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 5.55727 ms
+SLEEP REQUEST | Sensor: 1 | Time: 3 s
+SLEEP REQUEST | Sensor: 2 | Time: 3.1 s
+SLEEP REQUEST | Sensor: 3 | Time: 3.2 s
+REQUEST CREATED | Sensor: 1 | Time: 20 s
+REQUEST TX | Sensor: 1 | Request ID: 1 | Attempt: 1 | Time: 20 s | Socket accepted: 1
+ALARM DETECTED | Sensor: 1 | Time: 32 s | Pressure: 4.6 bar
+WAKE UP | Sensor: 1 | Time: 32 s
+ALARM DETECTED | Sensor: 2 | Time: 32.1 s | Pressure: 4.6 bar
+WAKE UP | Sensor: 2 | Time: 32.1 s
+ALARM DETECTED | Sensor: 3 | Time: 32.2 s | Pressure: 4.6 bar
+WAKE UP | Sensor: 3 | Time: 32.2 s
+ALARM TX | Sensor: 1 | Sequence: 1 | Detected: 32 s | Time: 34 s
+Time: 34.0116 s | Sensor: 1 | Sequence: 1 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 11.5753 ms
+REQUEST TX | Sensor: 1 | Request ID: 1 | Attempt: 2 | Time: 34.0116 s | Socket accepted: 1
+ALARM TX | Sensor: 2 | Sequence: 1 | Detected: 32.1 s | Time: 34.1 s
+Time: 34.1036 s | Sensor: 2 | Sequence: 1 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 3.57525 ms
+ALARM TX | Sensor: 3 | Sequence: 1 | Detected: 32.2 s | Time: 34.2 s
+Time: 34.2076 s | Sensor: 3 | Sequence: 1 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 7.56627 ms
+SLEEP REQUEST | Sensor: 1 | Time: 35 s
+SLEEP REQUEST | Sensor: 2 | Time: 35.1 s
+SLEEP REQUEST | Sensor: 3 | Time: 35.2 s
+WAKE UP | Sensor: 1 | Time: 60 s
+WAKE UP | Sensor: 2 | Time: 60.1 s
+WAKE UP | Sensor: 3 | Time: 60.2 s
+Time: 62.0095 s | Sensor: 1 | Sequence: 2 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 9.53927 ms
+REQUEST TX | Sensor: 1 | Request ID: 1 | Attempt: 3 | Time: 62.0095 s | Socket accepted: 1
+Time: 62.1095 s | Sensor: 2 | Sequence: 2 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 9.54825 ms
+Time: 62.2106 s | Sensor: 3 | Sequence: 2 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 10.5573 ms
+SLEEP REQUEST | Sensor: 1 | Time: 63 s
+SLEEP REQUEST | Sensor: 2 | Time: 63.1 s
+SLEEP REQUEST | Sensor: 3 | Time: 63.2 s
+WAKE UP | Sensor: 1 | Time: 120 s
+WAKE UP | Sensor: 2 | Time: 120.1 s
+WAKE UP | Sensor: 3 | Time: 120.2 s
+Time: 122.004 s | Sensor: 1 | Sequence: 3 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 4.46727 ms
+REQUEST TX | Sensor: 1 | Request ID: 1 | Attempt: 4 | Time: 122.004 s | Socket accepted: 1
+Time: 122.108 s | Sensor: 2 | Sequence: 3 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 7.57525 ms
+Time: 122.207 s | Sensor: 3 | Sequence: 3 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 6.51227 ms
+SLEEP REQUEST | Sensor: 1 | Time: 123 s
+SLEEP REQUEST | Sensor: 2 | Time: 123.1 s
+SLEEP REQUEST | Sensor: 3 | Time: 123.2 s
+ALARM DETECTED | Sensor: 1 | Time: 152 s | Pressure: 4.6 bar
+WAKE UP | Sensor: 1 | Time: 152 s
+ALARM DETECTED | Sensor: 2 | Time: 152.1 s | Pressure: 4.6 bar
+WAKE UP | Sensor: 2 | Time: 152.1 s
+ALARM DETECTED | Sensor: 3 | Time: 152.2 s | Pressure: 4.6 bar
+WAKE UP | Sensor: 3 | Time: 152.2 s
+ALARM TX | Sensor: 1 | Sequence: 4 | Detected: 152 s | Time: 154 s
+Time: 154.008 s | Sensor: 1 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 7.52127 ms
+REQUEST TX | Sensor: 1 | Request ID: 1 | Attempt: 5 | Time: 154.008 s | Socket accepted: 1
+REQUEST RX | Sensor: 1 | Request ID: 1 | Time: 154.019 s
+RESPONSE GENERATED | Sensor: 1 | Pressure: 4.6 bar | Time: 154.019 s
+REQUEST COMPLETED | Sensor: 1 | Request ID: 1 | Attempts: 5 | Response time: 134.021 s
+Time: 154.021 s | Sensor: 1 | Sequence: 1 | Pressure: 4.6 bar | Type: RESPONSE | Size: 64 B | Delay: 2.38322 ms
+ALARM TX | Sensor: 2 | Sequence: 4 | Detected: 152.1 s | Time: 154.1 s
+Time: 154.105 s | Sensor: 2 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 4.55725 ms
+ALARM TX | Sensor: 3 | Sequence: 4 | Detected: 152.2 s | Time: 154.2 s
+Time: 154.207 s | Sensor: 3 | Sequence: 4 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 6.53927 ms
+SLEEP REQUEST | Sensor: 1 | Time: 155.019 s
+SLEEP REQUEST | Sensor: 2 | Time: 155.1 s
+SLEEP REQUEST | Sensor: 3 | Time: 155.2 s
+WAKE UP | Sensor: 1 | Time: 180 s
+WAKE UP | Sensor: 2 | Time: 180.1 s
+WAKE UP | Sensor: 3 | Time: 180.2 s
+Time: 182.013 s | Sensor: 1 | Sequence: 5 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 12.5573 ms
+Time: 182.113 s | Sensor: 2 | Sequence: 5 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 12.5303 ms
+Time: 182.21 s | Sensor: 3 | Sequence: 5 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 9.58427 ms
+SLEEP REQUEST | Sensor: 1 | Time: 183 s
+SLEEP REQUEST | Sensor: 2 | Time: 183.1 s
+SLEEP REQUEST | Sensor: 3 | Time: 183.2 s
+WAKE UP | Sensor: 1 | Time: 240 s
+WAKE UP | Sensor: 2 | Time: 240.1 s
+WAKE UP | Sensor: 3 | Time: 240.2 s
+Time: 242.012 s | Sensor: 1 | Sequence: 6 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 11.5213 ms
+Time: 242.113 s | Sensor: 2 | Sequence: 6 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 12.5753 ms
+Time: 242.209 s | Sensor: 3 | Sequence: 6 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 9.48527 ms
+SLEEP REQUEST | Sensor: 1 | Time: 243 s
+SLEEP REQUEST | Sensor: 2 | Time: 243.1 s
+SLEEP REQUEST | Sensor: 3 | Time: 243.2 s
+ALARM DETECTED | Sensor: 1 | Time: 272 s | Pressure: 4.6 bar
+WAKE UP | Sensor: 1 | Time: 272 s
+ALARM DETECTED | Sensor: 2 | Time: 272.1 s | Pressure: 4.6 bar
+WAKE UP | Sensor: 2 | Time: 272.1 s
+ALARM DETECTED | Sensor: 3 | Time: 272.2 s | Pressure: 4.6 bar
+WAKE UP | Sensor: 3 | Time: 272.2 s
+ALARM TX | Sensor: 1 | Sequence: 7 | Detected: 272 s | Time: 274 s
+Time: 274.005 s | Sensor: 1 | Sequence: 7 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 4.57527 ms
+ALARM TX | Sensor: 2 | Sequence: 7 | Detected: 272.1 s | Time: 274.1 s
+Time: 274.108 s | Sensor: 2 | Sequence: 7 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 7.54825 ms
+ALARM TX | Sensor: 3 | Sequence: 7 | Detected: 272.2 s | Time: 274.2 s
+Time: 274.205 s | Sensor: 3 | Sequence: 7 | Pressure: 4.6 bar | Type: ALARM | Size: 64 B | Delay: 4.53927 ms
+SLEEP REQUEST | Sensor: 1 | Time: 275 s
+SLEEP REQUEST | Sensor: 2 | Time: 275.1 s
+SLEEP REQUEST | Sensor: 3 | Time: 275.2 s
+WAKE UP | Sensor: 1 | Time: 300 s
+WAKE UP | Sensor: 2 | Time: 300.1 s
+WAKE UP | Sensor: 3 | Time: 300.2 s
+Time: 302.01 s | Sensor: 1 | Sequence: 8 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 9.57527 ms
+Time: 302.106 s | Sensor: 2 | Sequence: 8 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 5.55725 ms
+Time: 302.212 s | Sensor: 3 | Sequence: 8 | Pressure: 3.2 bar | Type: MEASUREMENT | Size: 64 B | Delay: 11.5753 ms
+SLEEP REQUEST | Sensor: 1 | Time: 302.5 s
+SLEEP REQUEST | Sensor: 2 | Time: 302.5 s
+SLEEP REQUEST | Sensor: 3 | Time: 302.5 s
+
+===== IOT SERVER RESULTS =====
+Received packets: 28
+Received bytes: 1792
+Received alarms: 9
+==============================
+
+===== SECURITY RESULTS =====
+Security enabled: 0
+Server authentication rejects: 0
+Sensor authentication rejects: 0
+Server replay rejects: 0
+============================
+
+===== QUERY RESULTS =====
+Received responses: 1
+Pending requests: 0
+Detected alarms: 9
+
+Planned regular reports: 18
+Received packets (regular + alarms + responses): 28
+Actual received alarms: 9
+
+===== ENERGY RESULTS =====
+Sensor 1
+Initial energy: 1200 J
+Remaining energy: 1150.68 J
+Consumed energy: 49.3167 J
+
+Sensor 2
+Initial energy: 1200 J
+Remaining energy: 1150.7 J
+Consumed energy: 49.3019 J
+
+Sensor 3
+Initial energy: 1200 J
+Remaining energy: 1150.7 J
+Consumed energy: 49.3011 J
+

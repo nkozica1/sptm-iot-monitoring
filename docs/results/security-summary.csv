@@ -1,0 +1,3 @@
+Security,Detected_mean,Detected_std,Received_mean,Received_std,Alarm_delivery_pct_mean,Alarm_delivery_pct_std,Received_packets_mean,Received_packets_std,Received_bytes_mean,Received_bytes_std,Network_delay_ms_mean,Network_delay_ms_std,Response_time_s_mean,Response_time_s_std,Energy_J_mean,Energy_J_std
+0,9,0.0,9,0.0,100.0,0.0,28,0.0,1792,0.0,7.827162444444444,1.4182937876606925,2.0078271624444444,0.0014182937876606155,147.91832171799993,0.0031212875308977987
+1,9,0.0,9,0.0,100.0,0.0,28,0.0,2688,0.0,7.896762444444444,1.4182937876606925,2.0078967624444446,0.001418293787660724,147.91912892199997,0.003121287686996566
