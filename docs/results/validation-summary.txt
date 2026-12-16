@@ -1,0 +1,20 @@
+Calibration (cycles 1-4):
+Active power: 146.6980494007521
+Sleep power: 1.8018018018018018
+Active duration: 10.479607250755288
+Period: 24.169184290030213
+First wake: 20.581570996978854
+
+Validation (cycles 5-8):
+Cycle 5: Ref=1.9752 J, Sim=1.5636 J, energy error=-20.84%, wake error=-0.376 s
+Cycle 6: Ref=1.5835 J, Sim=1.5636 J, energy error=-1.26%, wake error=-3.019 s
+Cycle 7: Ref=1.9037 J, Sim=1.5636 J, energy error=-17.87%, wake error=-3.773 s
+Cycle 8: Ref=1.5700 J, Sim=1.5636 J, energy error=-0.41%, wake error=-6.038 s
+Power MAE: 50.105067 mW
+Reference energy: 7.032425 J
+Simulation energy: 6.254208 J
+Total relative energy error: -11.066%
+Mean absolute cycle energy error: 0.194554 J
+Mean absolute wake error: 3.301465 s
+
+CSV files and figures created.
