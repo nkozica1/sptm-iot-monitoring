@@ -181,13 +181,15 @@ fig, ax = plt.subplots(figsize=(7.2, 3.5))
 cycles = r[:,0]
 
 ax.bar(cycles-0.19, r[:,6], width=0.38,
-       color="#C83D43", label="Referentno mjerenje")
+       color="#C83D43", label="Referentno mjerenje (digitalizirano)")
 
 ax.bar(cycles+0.19, r[:,7], width=0.38,
        color="#2357A0", label="ns-3 simulacija")
 
-ax.set(xticks=cycles, xlabel="Ciklus", ylabel="Energija [J]",
+ax.set(xticks=cycles, xlabel="Vremenski interval [s]", ylabel="Energija [J]",
        ylim=(0, 1.25*max(r[:,6].max(), r[:,7].max())))
+
+ax.set_xticklabels(["110–135", "135–160", "160–185", "185–210"])
 
 ax.legend(fontsize=9, loc="upper right")
 ax.grid(axis="y", alpha=0.22)
