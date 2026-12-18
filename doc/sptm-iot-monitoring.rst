@@ -1,98 +1,111 @@
-Example Module Documentation
-----------------------------
-
-.. include:: replace.txt
-.. highlight:: cpp
-
-.. heading hierarchy:
-   ------------- Chapter
-   ************* Section (#.#)
-   ============= Subsection (#.#.#)
-   ############# Paragraph (no number)
-
-This is a suggested outline for adding new module documentation to |ns3|.
-See ``src/click/doc/click.rst`` for an example.
-
-The introductory paragraph is for describing what this code is trying to
-model.
-
-For consistency (italicized formatting), please use |ns3| to refer to
-ns-3 in the documentation (and likewise, |ns2| for ns-2).  These macros
-are defined in the file ``replace.txt``.
+SPTM IoT Monitoring Module
+--------------------------
 
 Model Description
 *****************
 
-The source code for the new module lives in the directory ``contrib/sptm-iot-monitoring``.
-
-Add here a basic description of what is being modeled.
+The sptm-iot-monitoring module implements an IoT-based water pressure
+monitoring system for ns-3.42. The system models wireless sensors that
+periodically transmit pressure measurements to a central server and
+generate alarms when the pressure reaches or exceeds 4 bar.
 
 Design
 ======
 
-Briefly describe the software design of the model and how it fits into
-the existing ns-3 architecture.
+The module consists of four main components:
+
+* ``IoTSensorApp``: pressure monitoring, periodic reporting,
+  alarm generation and responses to server requests.
+* ``IoTServerApp``: packet reception, message processing,
+  authentication and collection of statistics.
+* ``IoTSensorHeader``: a custom 17-byte header containing the
+  sensor identifier, sequence number, message type and timestamp.
+* ``IoTSecurity``: HMAC-SHA256 message authentication and integrity
+  verification using OpenSSL.
+
+The network topology consists of IEEE 802.11g wireless sensors,
+a Wi-Fi access point and a server connected through a point-to-point
+link. Application messages are transmitted using UDP.
+
+Energy Management
+=================
+
+The simulation scenarios support battery energy monitoring,
+Wi-Fi sleep and wake-up operation, alarm-triggered wake-up
+and device shutdown when the configured energy threshold is reached.
+
+Security
+========
+
+The security mechanism uses HMAC-SHA256 with a 32-byte
+authentication tag. The server verifies message authenticity
+and integrity. Sequence numbers are used for replay detection
+of measurement and alarm messages.
 
 Scope and Limitations
 =====================
 
-What can the model do?  What can it not do?  Please use this section to
-describe the scope and limitations of the model.
+The model uses simulated pressure measurements rather than
+measurements from physical sensors.
 
-References
-==========
+Energy consumption is evaluated using simulation models.
+The computational energy cost of HMAC processing is not
+explicitly modeled.
 
-Add academic citations here, such as if you published a paper on this
-model, or if readers should read a particular specification or other work.
+HMAC provides authentication and integrity but does not
+provide message confidentiality. Production-grade key
+distribution and management are outside the project scope.
+
+The energy validation evaluates an equivalent sleep and
+active power model rather than the complete wireless system.
 
 Usage
 *****
 
-This section is principally concerned with the usage of your model, using
-the public API.  Focus first on most common usage patterns, then go
-into more advanced topics.
-
-Building New Module
-===================
-
-Include this subsection only if there are special build instructions or
-platform limitations.
-
-Helpers
-=======
-
-What helper API will users typically use?  Describe it here.
-
-Attributes
-==========
-
-What classes hold attributes, and what are the key ones worth mentioning?
-
-Output
-======
-
-What kind of data does the model generate?  What are the key trace
-sources?   What kind of logging output can be enabled?
-
-Advanced Usage
-==============
-
-Go into further details (such as using the API outside of the helpers)
-in additional sections, as needed.
+The module requires ns-3.42 and OpenSSL Crypto.
+Installation instructions and required ns-3 patches are
+described in the repository README.
 
 Examples
 ========
 
-What examples using this new code are available?  Describe them here.
+* ``iot-basic``: basic wireless IoT monitoring topology.
+* ``iot-sensor-test``: sensor application demonstration.
+* ``iot-server-test``: sensor-server communication demonstration.
+* ``iot-energy``: energy consumption and network experiments.
+* ``iot-alarm``: alarm generation and wake-up behavior.
+* ``iot-query``: bidirectional sensor-server communication.
+* ``iot-secure``: authenticated IoT communication.
+* ``iot-security-test``: HMAC authentication verification.
+* ``iot-energy-validation``: equivalent energy model validation.
 
-Troubleshooting
-===============
+Output
+======
 
-Add any tips for avoiding pitfalls, etc.
+The simulation scenarios provide packet statistics, transmission
+delays, alarm counts and energy consumption data.
+
+Experimental results, statistical summaries, analysis scripts
+and generated figures are available in ``docs/results``.
 
 Validation
 **********
 
-Describe how the model has been tested/validated.  What tests run in the
-test suite?  How much API and code is covered by the tests?  Again,
-references to outside published work may help here.
+The module includes automated unit tests for custom header
+serialization and deserialization, and HMAC-SHA256
+authentication and integrity verification.
+
+The security tests cover valid messages, modified messages,
+incorrect keys and unsigned messages.
+
+Experimental evaluation includes battery lifetime, reporting
+intervals, alarm behavior, scalability, network conditions
+and security overhead.
+
+The equivalent energy model is evaluated against a published
+reference power consumption profile using separate calibration
+and evaluation intervals.
+
+The unit tests can be executed from the ns-3 root directory::
+
+    ./test.py -s sptm-iot-monitoring
