@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+/build/
+/cmake-cache/
+CMakeCache.txt
+CMakeFiles/
+*.o
+*.so
+*.a
+
+# Editor and temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Local simulation output
+/iot-results/
