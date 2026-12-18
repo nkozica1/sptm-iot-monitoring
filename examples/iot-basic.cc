@@ -178,7 +178,7 @@ main(int argc, char* argv[])
 
         // Mali vremenski pomak izmedju senzora
         sensor->SetStartTime(
-            Seconds(2.0 + 0.1 * i)
+            Seconds(2.0 + 0.5 * i / numSensors)
         );
 
         sensor->SetStopTime(Seconds(6.5));

@@ -1,7 +1,31 @@
 build_lib_example(
-    NAME sptm-iot-monitoring-example
-    SOURCE_FILES sptm-iot-monitoring-example.cc
-    LIBRARIES_TO_LINK ${libsptm-iot-monitoring}
+    NAME iot-basic
+    SOURCE_FILES iot-basic.cc
+    LIBRARIES_TO_LINK
+        ${libsptm-iot-monitoring}
+        ${libwifi}
+        ${libmobility}
+        ${libpoint-to-point}
+        ${libinternet}
+)
+
+build_lib_example(
+    NAME iot-sensor-test
+    SOURCE_FILES iot-sensor-test.cc
+    LIBRARIES_TO_LINK
+        ${libsptm-iot-monitoring}
+        ${libapplications}
+        ${libpoint-to-point}
+        ${libinternet}
+)
+
+build_lib_example(
+    NAME iot-server-test
+    SOURCE_FILES iot-server-test.cc
+    LIBRARIES_TO_LINK
+        ${libsptm-iot-monitoring}
+        ${libpoint-to-point}
+        ${libinternet}
 )
 build_lib_example(
     NAME iot-energy
