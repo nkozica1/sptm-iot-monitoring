@@ -1,86 +1,165 @@
-
-// Include a header file from your module to test.
-#include "ns3/sptm-iot-monitoring.h"
-
-// An essential include is test.h
+#include "ns3/iot-sensor-header.h"
+#include "ns3/iot-security.h"
+#include "ns3/packet.h"
 #include "ns3/test.h"
 
-// Do not put your test classes in namespace ns3.  You may find it useful
-// to use the using directive to access the ns3 namespace directly
+#include <vector>
+#include <string>
+
 using namespace ns3;
 
-// Add a doxygen group for tests.
-// If you have more than one test, this should be in only one of them.
-/**
- * \defgroup sptm-iot-monitoring-tests Tests for sptm-iot-monitoring
- * \ingroup sptm-iot-monitoring
- * \ingroup tests
- */
-
-// This is an example TestCase.
-/**
- * \ingroup sptm-iot-monitoring-tests
- * Test case for feature 1
- */
-class SptmIotMonitoringTestCase1 : public TestCase
+// Test serialization and deserialization of the IoT header.
+class IoTHeaderTestCase : public TestCase
 {
-  public:
-    SptmIotMonitoringTestCase1();
-    virtual ~SptmIotMonitoringTestCase1();
+public:
+    IoTHeaderTestCase()
+        : TestCase("IoT header serialization and deserialization")
+    {
+    }
 
-  private:
-    void DoRun() override;
+private:
+    void DoRun() override
+    {
+        IoTSensorHeader header;
+
+        header.SetSensorId(7);
+        header.SetSequence(123);
+        header.SetMessageType(IoTSensorHeader::ALARM);
+        header.SetTimestamp(123456789012ULL);
+
+        NS_TEST_ASSERT_MSG_EQ(
+            header.GetSerializedSize(), 17u,
+            "Incorrect header size");
+
+        Ptr<Packet> packet = Create<Packet>(47);
+        packet->AddHeader(header);
+
+        NS_TEST_ASSERT_MSG_EQ(
+            packet->GetSize(), 64u,
+            "Incorrect packet size");
+
+        IoTSensorHeader decoded;
+
+        uint32_t removed = packet->RemoveHeader(decoded);
+
+        NS_TEST_ASSERT_MSG_EQ(
+            removed, 17u,
+            "Incorrect deserialized header size");
+
+        NS_TEST_ASSERT_MSG_EQ(
+            decoded.GetSensorId(), 7u,
+            "Incorrect sensor ID");
+
+        NS_TEST_ASSERT_MSG_EQ(
+            decoded.GetSequence(), 123u,
+            "Incorrect sequence number");
+
+        NS_TEST_ASSERT_MSG_EQ(
+            static_cast<uint32_t>(decoded.GetMessageType()),
+            static_cast<uint32_t>(IoTSensorHeader::ALARM),
+            "Incorrect message type");
+
+        NS_TEST_ASSERT_MSG_EQ(
+            decoded.GetTimestamp(), 123456789012ULL,
+            "Incorrect timestamp");
+
+        NS_TEST_ASSERT_MSG_EQ(
+            packet->GetSize(), 47u,
+            "Incorrect remaining payload size");
+    }
 };
 
-// Add some help text to this case to describe what it is intended to test
-SptmIotMonitoringTestCase1::SptmIotMonitoringTestCase1()
-    : TestCase("SptmIotMonitoring test case (does nothing)")
+// Test HMAC-SHA256 authentication and integrity.
+class IoTSecurityTestCase : public TestCase
 {
-}
+public:
+    IoTSecurityTestCase()
+        : TestCase("IoT HMAC-SHA256 authentication and integrity")
+    {
+    }
 
-// This destructor does nothing but we include it as a reminder that
-// the test case should clean up after itself
-SptmIotMonitoringTestCase1::~SptmIotMonitoringTestCase1()
-{
-}
+private:
+    void DoRun() override
+    {
+        const std::string key = "SPTM-IOT-UNIT-TEST-KEY";
 
-//
-// This method is the pure virtual method from class TestCase that every
-// TestCase must implement
-//
-void
-SptmIotMonitoringTestCase1::DoRun()
-{
-    // A wide variety of test macros are available in src/core/test.h
-    NS_TEST_ASSERT_MSG_EQ(true, true, "true doesn't equal true for some reason");
-    // Use this one for floating point comparisons
-    NS_TEST_ASSERT_MSG_EQ_TOL(0.01, 0.01, 0.001, "Numbers are not equal within tolerance");
-}
+        Ptr<Packet> original = Create<Packet>(64);
 
-// The TestSuite class names the TestSuite, identifies what type of TestSuite,
-// and enables the TestCases to be run.  Typically, only the constructor for
-// this class must be defined
+        IoTSecurity::Sign(original, key);
 
-/**
- * \ingroup sptm-iot-monitoring-tests
- * TestSuite for module sptm-iot-monitoring
- */
+        NS_TEST_ASSERT_MSG_EQ(
+            original->GetSize(), 96u,
+            "Incorrect authenticated packet size");
+
+        // Valid message.
+        Ptr<Packet> valid = original->Copy();
+
+        bool accepted =
+            IoTSecurity::VerifyAndRemove(valid, key);
+
+        NS_TEST_ASSERT_MSG_EQ(
+            accepted, true,
+            "Valid message was rejected");
+
+        NS_TEST_ASSERT_MSG_EQ(
+            valid->GetSize(), 64u,
+            "Authentication tag was not removed");
+
+        // Modified message.
+        std::vector<uint8_t> bytes(original->GetSize());
+
+        original->CopyData(bytes.data(), bytes.size());
+
+        bytes[20] ^= 0x01;
+
+        Ptr<Packet> modified =
+            Create<Packet>(bytes.data(), bytes.size());
+
+        bool modifiedAccepted =
+            IoTSecurity::VerifyAndRemove(modified, key);
+
+        NS_TEST_ASSERT_MSG_EQ(
+            modifiedAccepted, false,
+            "Modified message was accepted");
+
+        // Incorrect key.
+        Ptr<Packet> wrongKey = original->Copy();
+
+        bool wrongKeyAccepted =
+            IoTSecurity::VerifyAndRemove(
+                wrongKey, "INCORRECT-KEY");
+
+        NS_TEST_ASSERT_MSG_EQ(
+            wrongKeyAccepted, false,
+            "Message with incorrect key was accepted");
+
+        // Unsigned message.
+        Ptr<Packet> unsignedPacket = Create<Packet>(64);
+
+        bool unsignedAccepted =
+            IoTSecurity::VerifyAndRemove(
+                unsignedPacket, key);
+
+        NS_TEST_ASSERT_MSG_EQ(
+            unsignedAccepted, false,
+            "Unsigned message was accepted");
+    }
+};
+
 class SptmIotMonitoringTestSuite : public TestSuite
 {
-  public:
-    SptmIotMonitoringTestSuite();
+public:
+    SptmIotMonitoringTestSuite()
+        : TestSuite("sptm-iot-monitoring", Type::UNIT)
+    {
+        AddTestCase(
+            new IoTHeaderTestCase,
+            TestCase::Duration::QUICK);
+
+        AddTestCase(
+            new IoTSecurityTestCase,
+            TestCase::Duration::QUICK);
+    }
 };
 
-SptmIotMonitoringTestSuite::SptmIotMonitoringTestSuite()
-    : TestSuite("sptm-iot-monitoring", Type::UNIT)
-{
-    // Duration for TestCase can be QUICK, EXTENSIVE or TAKES_FOREVER
-    AddTestCase(new SptmIotMonitoringTestCase1, TestCase::Duration::QUICK);
-}
-
-// Do not forget to allocate an instance of this TestSuite
-/**
- * \ingroup sptm-iot-monitoring-tests
- * Static variable for test initialization
- */
-static SptmIotMonitoringTestSuite ssptmIotMonitoringTestSuite;
+static SptmIotMonitoringTestSuite g_sptmIotMonitoringTestSuite;

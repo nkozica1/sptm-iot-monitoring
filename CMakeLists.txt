@@ -24,4 +24,7 @@ build_lib(
         ${libnetwork}
         ${libinternet}
         OpenSSL::Crypto
+
+    TEST_SOURCES
+        test/sptm-iot-monitoring-test-suite.cc
 )
